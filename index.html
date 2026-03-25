@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梅溪华府拆除工程报价单</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "SimSun", serif;
+        }
+        body {
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 25mm;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+        table th, table td {
+            border: 1px solid #333;
+            padding: 10px 12px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        table th {
+            background: #f5f5f5;
+        }
+        .price-box {
+            text-align: right;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .info {
+            line-height: 2;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+        .sign-area {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            font-size: 16px;
+        }
+        .date {
+            text-align: right;
+            margin-top: 30px;
+            font-size: 16px;
+        }
+        .export-btn {
+            display: block;
+            width: 200px;
+            height: 45px;
+            line-height: 45px;
+            background-color: #2c5aa0;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            margin: 20px auto;
+            cursor: pointer;
+            font-size: 16px;
+            border: none;
+        }
+        .export-btn:hover {
+            background-color: #1e4080;
+        }
+        @media print {
+            body { background: none; padding: 0; }
+            .a4-page { box-shadow: none; padding: 0; margin: 0; }
+            .export-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <button class="export-btn" onclick="exportToPDF()">导出为 A4 PDF</button>
+
+    <div class="a4-page" id="contract">
+        <div class="title">梅溪华府拆除工程报价单</div>
+        <div class="subtitle">5栋3404室 | 全屋拆除项目</div>
+
+        <table>
+            <tr>
+                <th>序号</th>
+                <th>项目内容</th>
+            </tr>
+            <tr><td>①</td><td>全屋吊顶全部拆除</td></tr>
+            <tr><td>②</td><td>三卫一厨墙、地面瓷砖、顶、卫生间沉箱拆除到位</td></tr>
+            <tr><td>③</td><td>除入户门以外的所有门全部拆除（含卫生间隔断）</td></tr>
+            <tr><td>④</td><td>4个卧室的地面木地板拆除</td></tr>
+            <tr><td>⑤</td><td>客餐厅、阳台、生活阳台地面瓷砖拆除；砂浆找平层拆除，保留地暖管</td></tr>
+            <tr><td>⑥</td><td>业主保留：三个卫生间淋浴龙头、厨房洗碗机、燃气灶、水龙头、主卫马桶，施工方无偿无损拆带；其余家具、门由施工方自行处理</td></tr>
+            <tr><td>⑦</td><td>施工期间做好现场防护，不得损坏公共区域设施，文明施工</td></tr>
+            <tr><td>⑧</td><td>全屋开关、插座面板、总开关以下电线全拆，只保留灯线，方便后期穿线</td></tr>
+            <tr><td>⑨</td><td>墙面、顶面腻子灰铲除，保温墙铲除</td></tr>
+            <tr><td>⑩</td><td>电梯厅地面、墙面贴膜保护；生活阳台挂防护网</td></tr>
+            <tr><td>⑪</td><td>客餐厅地面找平层拆除时尽量不损坏地暖</td></tr>
+            <tr><td>⑫</td><td>拆除期间所有建筑垃圾由施工方清运出小区</td></tr>
+            <tr><td>⑬</td><td>垃圾按物业要求：当天产生当天清运</td></tr>
+            <tr><td>⑭</td><td>厨房燃气灶、油烟机、洗碗机为一套，墙面排插无损拆卸归业主；其余物品由施工方自行处理</td></tr>
+        </table>
+
+        <div class="price-box">
+            拆除总费用：17800 元（大写：人民币壹万柒仟捌佰元整）
+        </div>
+
+        <div class="info">
+            <p>✅ 付款方式：进场2天付5000元 → 初步验收付11800元 → 最终验收付尾款1000元</p>
+            <p>✅ 安全责任：施工期间所有安全事故由施工方全权负责，与业主无关</p>
+            <p>✅ 施工周期：开工之日起8天内完成（周六、周日除外）</p>
+        </div>
+
+        <div class="sign-area">
+            <div>甲方（业主）签字：______________</div>
+            <div>乙方（施工方）签字：____________</div>
+        </div>
+        <div class="date">_______年____月____日</div>
+    </div>
+
+    <script>
+        function exportToPDF() {
+            const element = document.getElementById('contract');
+            const opt = {
+                margin: 0,
+                filename: '梅溪华府拆除报价单.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+            html2pdf().set(opt).from(element).save();
+        }
+    </script>
+</body>
+</html>
